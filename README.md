@@ -15,9 +15,6 @@ The problems I dealt with running five campus food spots in Coimbatore (star dis
 **[Classroom attendance from a group photograph](https://github.com/Srikoushikkamal/smart_attendance_face_rec)**
 Finds the faces in a class photo, matches them against reference photos and writes an attendance register. My final year project, published in IRJET in 2022, and rewritten in 2026 with tests after I found four bugs in the original. Python, OpenCV, dlib.
 
-**[query-triage](https://github.com/Srikoushikkamal/query-triage)**
-A PostgreSQL database with 8 million rows and three queries that are slow for three different reasons, each fixed and re-timed (up to 1000x faster). A tool, `triage.py`, reads the `EXPLAIN ANALYZE` output, asks an LLM for a fix and proves it by timing the query again, undoing it if it does not help. PostgreSQL, Docker, Python, SQL.
-
 **[Dublin bus real-time data](https://github.com/Srikoushikkamal/Dublin_bus_prediction)**
 Collects live trip updates from the National Transport Authority GTFS-R feed and reconciles them against the static timetable, with retries for feed gaps and checks for malformed or unmatched records. Python, pandas, pytest.
 
